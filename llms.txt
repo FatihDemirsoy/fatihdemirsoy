@@ -1,4 +1,25 @@
-# Fatih Demirsoy – Google Workspace email migration
+# Fatih Demirsoy – broadcast and IT engineer (remote)
+
+> Fatih Demirsoy is a broadcast and network engineer with 13+ years at TV channels. He runs vMix live production, playout and 24/7 streaming for a satellite TV channel and manages firewalls, VPNs and Active Directory for companies. He works fully remotely for clients worldwide. 35 reviews on Fiverr, all five stars.
+
+## Services
+- Live broadcast and vMix: setup and troubleshooting, SRT/NDI remote production, multistreaming (up to 5 platforms, vertical), vMix API automation scripts, HLS/ABR streaming servers with a web player for 24/7 web TV. Fixed-price packages on Fiverr from $35.
+- Networks and security: Sophos XG/XGS and FortiGate firewalls, site-to-site IPsec VPN, VLANs, 802.1X/RADIUS (Windows NPS) company Wi-Fi with Active Directory login, Windows Server, Active Directory, Group Policy, FTP/SFTP servers.
+- Business email: Google Workspace migration with a per-mailbox count report (own page below), SPF/DKIM/DMARC and deliverability.
+- TV signal monitoring and custom tools: alarms by phone call, Telegram and email when the picture freezes, goes black or audio drops; Python/PowerShell automation for playout and as-run logs.
+- Monthly remote support plans for TV channels and companies.
+
+## Hire or contact
+- Fiverr (payment protection): https://www.fiverr.com/fatihdemirsoy
+- Upwork: https://www.upwork.com/freelancers/~013177166509aec485
+- Email: contact@fatihdemirsoy.com (Turkish: bilgi@fatihdemirsoy.com), WhatsApp: +90 262 244 41 89
+- Languages: English, Turkish
+
+## Main pages
+- [English](https://fatihdemirsoy.com/en/): all services, background and reviews
+- [Türkçe](https://fatihdemirsoy.com/): bütün hizmetler, geçmiş ve yorumlar
+
+# Google Workspace email migration (detailed service)
 
 > Fatih Demirsoy is a network and systems administrator who migrates company email to Google Workspace from Yandex 360, cPanel/Plesk hosting mail, Microsoft 365 and other IMAP providers. Fixed prices, fully remote, with a per-mailbox email count report at handover that shows nothing went missing.
 
@@ -21,8 +42,8 @@
 - Quote form on every page below; WhatsApp: +90 262 244 41 89; email: contact@fatihdemirsoy.com (Turkish: bilgi@fatihdemirsoy.com)
 
 ## Pages
-- [Türkçe](https://fatihdemirsoy.com/): Şirket e-postalarınızı Yandex, cPanel, Plesk veya Microsoft 365’ten Google Workspace’e taşıyorum. DNS ayarları, güvenlik ve her kutu için mail sayımı dahil, sabit fiyatla.
-- [English](https://fatihdemirsoy.com/en/): I move your company email from Yandex, cPanel, Microsoft 365 or any other provider to Google Workspace. DNS, security settings and a per-mailbox email count included, at a fixed price.
+- [Türkçe](https://fatihdemirsoy.com/google-workspace/): Şirket e-postalarınızı Yandex, cPanel, Plesk veya Microsoft 365’ten Google Workspace’e taşıyorum. DNS ayarları, güvenlik ve her kutu için mail sayımı dahil, sabit fiyatla.
+- [English](https://fatihdemirsoy.com/en/google-workspace/): I move your company email from Yandex, cPanel, Microsoft 365 or any other provider to Google Workspace. DNS, security settings and a per-mailbox email count included, at a fixed price.
 - [Bahasa Indonesia](https://fatihdemirsoy.com/id/): Saya memindahkan email perusahaan Anda dari Yandex, cPanel, Microsoft 365 atau penyedia lain ke Google Workspace. Termasuk DNS, pengaturan keamanan, dan penghitungan email per kotak surat, dengan harga tetap.
 - [Azərbaycanca](https://fatihdemirsoy.com/az/): Şirkət e-poçtunuzu Yandex, cPanel, Microsoft 365 və ya digər provayderlərdən Google Workspace-ə köçürürəm. DNS, təhlükəsizlik ayarları və hər qutu üzrə məktub sayı daxil olmaqla, sabit qiymətlə.
 - [Svenska](https://fatihdemirsoy.com/sv/): Jag flyttar företagets e-post från Yandex, cPanel, Microsoft 365 eller annan leverantör till Google Workspace. DNS, säkerhetsinställningar och räkning per brevlåda ingår, till fast pris.

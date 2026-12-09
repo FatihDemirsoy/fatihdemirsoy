@@ -135,6 +135,7 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
  .card li a,.card li span.row{flex-direction:column;gap:.1rem}
 }
 @media (max-width:22.6rem){.facts dd{font-size:1rem}.facts{gap:.5rem}}
+.sys-end{margin:1.5rem 0 0;font-weight:700}
 </style>
 </head>
 <body>
@@ -278,6 +279,27 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <ul class="chips"><li>Engelska</li><li>Turkiska</li></ul>
         </div>
       </div>
+    </section>
+
+    <section class="block" id="systems">
+      <div class="measure">
+        <h2 class="sec">System jag har byggt åt mig själv</h2>
+        <p>Två system som jag använder varje dag. De visar hur jag arbetar: pålitliga verktyg som sköter sig själva och kräver lite tillsyn.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>Egen automationsserver</h3>
+          <p class="what">En server som går dygnet runt och som jag sköter från utlandet.</p>
+          <ul><li><span class="row"><span class="t">AI som körs på egen hårdvara, så att dokument och data stannar internt</span></span></li><li><span class="row"><span class="t">Claude för skript, automatisering och dokumentation</span></span></li><li><span class="row"><span class="t">En Telegram-bot som gör mina anteckningar till en ordnad kunskapsbas</span></span></li><li><span class="row"><span class="t">Schemalagda jobb och automatisk säkerhetskopiering var 30:e minut</span></span></li><li><span class="row"><span class="t">Ett privat videoarkiv på Cloudflare som bara behöriga kan öppna</span></span></li></ul>
+        </div>
+        <div class="card">
+          <h3>VPN som håller över satellitinternet</h3>
+          <p class="what">Jag arbetar på distans via Starlink. Vanlig VPN tappade hela tiden anslutningen, så jag byggde en liten låda som löser det.</p>
+          <ul><li><span class="row"><span class="t">En Raspberry Pi som skickar företagets VPN-trafik via Cloudflare WARP, så att anslutningen håller</span></span></li><li><span class="row"><span class="t">Ett eget Wi-Fi-nät: varje dator eller telefon som ansluter når kontorets nätverk</span></span></li><li><span class="row"><span class="t">En Windows-app som startar, stoppar och övervakar varje tunnel med ett klick</span></span></li></ul>
+          <p class="foot">Passar distansarbetare, fältpersonal och filialkontor med instabilt internet.</p>
+        </div>
+      </div>
+      <p class="sys-end">Jag kan bygga något liknande för ert företag. <a href="#contact">Berätta vad ni behöver →</a></p>
     </section>
 
     <section class="contact" id="contact">

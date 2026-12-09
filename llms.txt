@@ -44,10 +44,18 @@
 ## Pages
 - [Türkçe](https://fatihdemirsoy.com/google-workspace/): Şirket e-postalarınızı Yandex, cPanel, Plesk veya Microsoft 365’ten Google Workspace’e taşıyorum. DNS ayarları, güvenlik ve her kutu için mail sayımı dahil, sabit fiyatla.
 - [English](https://fatihdemirsoy.com/en/google-workspace/): I move your company email from Yandex, cPanel, Microsoft 365 or any other provider to Google Workspace. DNS, security settings and a per-mailbox email count included, at a fixed price.
-- [Bahasa Indonesia](https://fatihdemirsoy.com/id/): Saya memindahkan email perusahaan Anda dari Yandex, cPanel, Microsoft 365 atau penyedia lain ke Google Workspace. Termasuk DNS, pengaturan keamanan, dan penghitungan email per kotak surat, dengan harga tetap.
-- [Azərbaycanca](https://fatihdemirsoy.com/az/): Şirkət e-poçtunuzu Yandex, cPanel, Microsoft 365 və ya digər provayderlərdən Google Workspace-ə köçürürəm. DNS, təhlükəsizlik ayarları və hər qutu üzrə məktub sayı daxil olmaqla, sabit qiymətlə.
-- [Svenska](https://fatihdemirsoy.com/sv/): Jag flyttar företagets e-post från Yandex, cPanel, Microsoft 365 eller annan leverantör till Google Workspace. DNS, säkerhetsinställningar och räkning per brevlåda ingår, till fast pris.
-- [Русский](https://fatihdemirsoy.com/ru/): Переношу корпоративную почту из Яндекс 360, cPanel, Microsoft 365 и других сервисов в Google Workspace. DNS, настройки безопасности и подсчёт писем по каждому ящику, по фиксированной цене.
+- [Bahasa Indonesia](https://fatihdemirsoy.com/id/google-workspace/): Saya memindahkan email perusahaan Anda dari Yandex, cPanel, Microsoft 365 atau penyedia lain ke Google Workspace. Termasuk DNS, pengaturan keamanan, dan penghitungan email per kotak surat, dengan harga tetap.
+- [Azərbaycanca](https://fatihdemirsoy.com/az/google-workspace/): Şirkət e-poçtunuzu Yandex, cPanel, Microsoft 365 və ya digər provayderlərdən Google Workspace-ə köçürürəm. DNS, təhlükəsizlik ayarları və hər qutu üzrə məktub sayı daxil olmaqla, sabit qiymətlə.
+- [Svenska](https://fatihdemirsoy.com/sv/google-workspace/): Jag flyttar företagets e-post från Yandex, cPanel, Microsoft 365 eller annan leverantör till Google Workspace. DNS, säkerhetsinställningar och räkning per brevlåda ingår, till fast pris.
+- [Русский](https://fatihdemirsoy.com/ru/google-workspace/): Переношу корпоративную почту из Яндекс 360, cPanel, Microsoft 365 и других сервисов в Google Workspace. DNS, настройки безопасности и подсчёт писем по каждому ящику, по фиксированной цене.
 
 ## Optional
 - [Privacy policy](https://fatihdemirsoy.com/en/privacy/)
+
+## Home page in other languages
+- [Türkçe](https://fatihdemirsoy.com/)
+- [English](https://fatihdemirsoy.com/en/)
+- [Bahasa Indonesia](https://fatihdemirsoy.com/id/)
+- [Azərbaycanca](https://fatihdemirsoy.com/az/)
+- [Svenska](https://fatihdemirsoy.com/sv/)
+- [Русский](https://fatihdemirsoy.com/ru/)

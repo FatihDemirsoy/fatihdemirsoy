@@ -115,7 +115,8 @@ h2.sec{font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.15;letter-spacing:-.02
 .way.main{border:2px solid var(--ok)}
 .way h3{margin:0 0 .4rem;font-size:1.15rem}
 .way p{margin:0 0 1rem;color:var(--muted)}
-.way .btn{margin:.25rem .5rem .25rem 0}
+.way .btn{margin:.25rem .5rem .25rem 0;overflow-wrap:anywhere}
+.ways>*{min-width:0}
 footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px solid var(--line)}
 @media (max-width:40rem){
  .wrap{padding:0 1rem}
@@ -126,11 +127,14 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
  h1{font-size:clamp(1.9rem,8.5vw,2.4rem)}
  .lede{font-size:1.08rem}
  .ctas .btn,.way .btn{display:block;text-align:center;width:100%;margin:.4rem 0}
- .facts dd{font-size:1.2rem}
+ .facts dd{font-size:1.1rem}
+ .ctas .btn,.way .btn{padding-left:.75rem;padding-right:.75rem}
+ .way .btn[href^="mailto:"]{font-size:.95rem}
  section.block{padding:2.5rem 0}
  .timeline li{grid-template-columns:1fr;gap:.2rem}
  .card li a,.card li span.row{flex-direction:column;gap:.1rem}
 }
+@media (max-width:22.6rem){.facts dd{font-size:1rem}.facts{gap:.5rem}}
 </style>
 </head>
 <body>
@@ -182,28 +186,28 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <h3>Canlı yayım və vMix</h3>
           <p class="what">Kilsələr, studiyalar, tədbir prodüserləri və TV kanalları üçün.</p>
           <ul>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/configure-your-vmix-setup-and-prepare-it-for-streaming" rel="noopener"><span class="t">vMix quraşdırılması və ya tez düzəliş: kadr itkisi, səs sinxronu, qrafika</span><span class="p">$40-dan</span></a></li>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-vmix-remote-production-with-srt-and-ndi" rel="noopener"><span class="t">SRT və NDI ilə məsafədən kameralar, qonaqlar və studiyalararası bağlantı</span><span class="p">$80-dan</span></a></li>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-obs-settings-to-make-a-live-stream-from-vmix-to-instagram" rel="noopener"><span class="t">Eyni anda 5 platformaya yayım, şaquli yayım daxil</span><span class="p">$35-dan</span></a></li>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/make-a-watch-folder-script-for-vmix" rel="noopener"><span class="t">vMix API ilə avtomatlaşdırma skriptləri</span><span class="p">$60-dan</span></a></li>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-an-hls-streaming-server-and-web-player-for-your-tv-channel" rel="noopener"><span class="t">Öz 24/7 veb TV-niz: HLS server və veb pleyer</span><span class="p">$50-dan</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/configure-your-vmix-setup-and-prepare-it-for-streaming" rel="noopener"><span class="t">vMix quraşdırılması və ya tez düzəliş: kadr itkisi, səs sinxronu, qrafika</span><span class="p">$40 və yuxarı</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-vmix-remote-production-with-srt-and-ndi" rel="noopener"><span class="t">SRT və NDI ilə məsafədən kameralar, qonaqlar və studiyalararası bağlantı</span><span class="p">$80 və yuxarı</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-obs-settings-to-make-a-live-stream-from-vmix-to-instagram" rel="noopener"><span class="t">Eyni anda 5 platformaya yayım, şaquli yayım daxil</span><span class="p">$35 və yuxarı</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/make-a-watch-folder-script-for-vmix" rel="noopener"><span class="t">vMix API ilə avtomatlaşdırma skriptləri</span><span class="p">$60 və yuxarı</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-an-hls-streaming-server-and-web-player-for-your-tv-channel" rel="noopener"><span class="t">Öz 24/7 veb TV-niz: HLS server və veb pleyer</span><span class="p">$50 və yuxarı</span></a></li>
           </ul>
         </div>
         <div class="card">
           <h3>Şəbəkə və təhlükəsizlik</h3>
           <p class="what">Ofislər, fabriklər və çoxfilialli şirkətlər üçün.</p>
           <ul>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/configure-your-sophos-or-fortigate-firewall-vpn-and-vlans" rel="noopener"><span class="t">Sophos və FortiGate firewall, filiallararası VPN, VLAN</span><span class="p">$50-dan</span></a></li>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-enterprise-wifi-with-nps-radius-and-active-directory-login" rel="noopener"><span class="t">Hər kəsin öz hesabı ilə daxil olduğu şirkət Wi-Fi şəbəkəsi (802.1X)</span><span class="p">$60-dan</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/configure-your-sophos-or-fortigate-firewall-vpn-and-vlans" rel="noopener"><span class="t">Sophos və FortiGate firewall, filiallararası VPN, VLAN</span><span class="p">$50 və yuxarı</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-enterprise-wifi-with-nps-radius-and-active-directory-login" rel="noopener"><span class="t">Hər kəsin öz hesabı ilə daxil olduğu şirkət Wi-Fi şəbəkəsi (802.1X)</span><span class="p">$60 və yuxarı</span></a></li>
             <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-enterprise-wifi-with-nps-radius-and-active-directory-login" rel="noopener"><span class="t">Windows Server, Active Directory, DNS və Group Policy</span><span class="p">fərdi təklif</span></a></li>
-            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-file-zilla-ftp-server-for-you-on-windows" rel="noopener"><span class="t">Təhlükəsiz FTP / SFTP server, istəsəniz yalnız VPN ilə giriş</span><span class="p">$25-dan</span></a></li>
+            <li><a href="https://www.fiverr.com/fatihdemirsoy/set-up-file-zilla-ftp-server-for-you-on-windows" rel="noopener"><span class="t">Təhlükəsiz FTP / SFTP server, istəsəniz yalnız VPN ilə giriş</span><span class="p">$25 və yuxarı</span></a></li>
           </ul>
         </div>
         <div class="card">
           <h3>Korporativ e-poçt</h3>
           <p class="what">Google Workspace-ə keçən və ya məktubları spama düşən şirkətlər üçün.</p>
           <ul>
-            <li><a href="/az/google-workspace/"><span class="t">Google Workspace-ə köçürmə, hər qutu üçün sayma hesabatı ilə</span><span class="p">$115-dan</span></a></li>
+            <li><a href="/az/google-workspace/"><span class="t">Google Workspace-ə köçürmə, hər qutu üçün sayma hesabatı ilə</span><span class="p">$115 və yuxarı</span></a></li>
             <li><span class="row"><span class="t">SPF, DKIM və DMARC quraşdırılması, spama düşən məktublar</span><span class="p">fərdi təklif</span></span></li>
           </ul>
           <p class="foot">Son iş: 2 domen və 38 qutu Yandex-dən köçürüldü. Köçürmə aləti bir qutuda “tamamlandı” göstərdi, amma sayma 4.400 məktubun çatışmadığını üzə çıxardı və qutunu təhvildən əvvəl yenidən köçürdüm.</p>

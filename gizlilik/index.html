@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8">
+<html lang="tr"><head><meta charset="utf-8"><script id="tema-bas">try{var t=localStorage.getItem("site-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gizlilik | Fatih Demirsoy</title>
 <meta name="robots" content="noindex, follow">
@@ -233,9 +233,9 @@ figure.report{margin:0}
 .legal p,.legal li{color:var(--ink)}
 .legal .stand{color:var(--muted);margin-bottom:2rem}
 .legal ul{padding-left:1.2rem}
-</style></head>
+/*tema*/:root[data-theme=light]{--bg:#EDF1EF;--surface:#F8FAF9;--ink:#1B2A31;--muted:#56666D;--line:#C9D3CF;--ok:#0E7A63;--diff:#A3245A;--accent:#1E4FBF;--on-accent:#FFFFFF;color-scheme:light}:root[data-theme=dark]{--bg:#121A1E;--surface:#1A252A;--ink:#E4ECE9;--muted:#9AAAA6;--line:#2E3D43;--ok:#3FC7A4;--diff:#F07AAB;--accent:#7EA2FF;--on-accent:#0D1620;color-scheme:dark}.theme-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;padding:0}.theme-btn:hover{background:var(--surface)}.theme-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.theme-btn svg{width:1.2rem;height:1.2rem}.theme-btn .i-sun{display:none}:root[data-theme=dark] .theme-btn .i-sun{display:block}:root[data-theme=dark] .theme-btn .i-moon{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .theme-btn .i-sun{display:block}:root:not([data-theme=light]) .theme-btn .i-moon{display:none}}/*tema-son*/</style></head>
 <body><div class="wrap">
-<header class="top"><a class="name" href="/">Fatih Demirsoy</a><a class="small" href="/">Ana sayfaya dön</a></header>
+<header class="top"><a class="name" href="/">Fatih Demirsoy</a><div class="top-right tema-sar"><button class="theme-btn" type="button" aria-label="Koyu / açık tema" title="Koyu / açık tema" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><a class="small" href="/">Ana sayfaya dön</a></div><!--tema-sar--></header>
 <main class="legal"><h1>Gizlilik ve kişisel verilerin korunması</h1>
 <p class="stand">Son güncelleme: Kasım 2026</p>
 
@@ -266,4 +266,6 @@ figure.report{margin:0}
 <h2>8. Haklarınız</h2>
 <p>KVKK m. 11 uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve zararın giderilmesini talep etme haklarına sahipsiniz. Başvurularınızı <a href="mailto:bilgi@fatihdemirsoy.com">bilgi@fatihdemirsoy.com</a> adresine iletebilirsiniz.</p></main>
 <footer>Fatih Demirsoy, <a href="mailto:bilgi@fatihdemirsoy.com">bilgi@fatihdemirsoy.com</a></footer>
-</div></body></html>
+</div>
+<script id="tema-son">(function(){var b=document.querySelector(".theme-btn");if(!b)return;var r=document.documentElement,m=window.matchMedia("(prefers-color-scheme: dark)");function cur(){return r.getAttribute("data-theme")||(m.matches?"dark":"light")}function upd(){b.setAttribute("aria-pressed",cur()==="dark"?"true":"false")}upd();b.addEventListener("click",function(){var n=cur()==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("site-theme",n)}catch(e){}upd()});})();</script>
+</body></html>

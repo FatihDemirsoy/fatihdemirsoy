@@ -283,10 +283,21 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
 
     <section class="block" id="systems">
       <div class="measure">
-        <h2 class="sec">Sistem yang saya bangun sendiri</h2>
-        <p>Dua sistem yang saya pakai setiap hari. Keduanya menunjukkan cara kerja saya: alat yang andal, berjalan sendiri, dan hampir tidak perlu dirawat.</p>
+        <h2 class="sec">Sistem yang saya bangun</h2>
+        <p>Empat sistem yang berjalan setiap hari: dua untuk stasiun TV satelit yang saya tangani dan dua untuk pekerjaan saya sendiri. Kodenya saya tulis sendiri, dibantu Claude.</p>
       </div>
       <div class="cards">
+        <div class="card" id="c3-webtv">
+          <h3>TV web 24/7 dan server restream</h3>
+          <p class="what">Membawa siaran stasiun TV satelit ke internet dan pulih sendiri saat ada gangguan.</p>
+          <ul><li><span class="row"><span class="t">Mengambil satu feed RTMP dari encoder dan menyalurkannya dalam beberapa resolusi (ABR / HLS): penonton dengan internet lambat otomatis turun ke resolusi lebih rendah</span></span></li><li><span class="row"><span class="t">Saat resolusi baru ditambahkan atau ada yang berhenti, master playlist memperbarui diri dalam 30 detik</span></span></li><li><span class="row"><span class="t">Player khusus untuk website kanal: pilihan resolusi, auto-reconnect, versi embed</span></span></li><li><span class="row"><span class="t">Health check tiap 5 menit: me-restart container yang macet secara otomatis dan memberi peringatan sebelum sertifikat SSL habis</span></span></li><li><span class="row"><span class="t">Hanya stream yang terbuka ke publik; panel admin dan statistik hanya bisa diakses dari jaringan internal</span></span></li><li><span class="row"><span class="t">Dashboard penonton: grafik jumlah penonton live dan riwayatnya</span></span></li><li><span class="row"><span class="t">Berjalan di Docker, di belakang nginx reverse proxy dan Cloudflare</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-alarm">
+          <h3>Sistem alarm siaran</h3>
+          <p class="what">Memantau kanal 24/7 dan menelepon tim saat terjadi masalah. Suatu malam siaran freeze 7 menit tanpa alarm, jadi saya merancang ulang sistemnya dari awal.</p>
+          <ul><li><span class="row"><span class="t">Mendeteksi freeze, black, silence, audio macet, loop, dan hilangnya sinyal pada sumber NDI</span></span></li><li><span class="row"><span class="t">Menelepon (SIP) dengan pengumuman suara jenis gangguannya; mengirim pesan Telegram dan email berisi snapshot serta klip pendek gangguan</span></span></li><li><span class="row"><span class="t">Dikelola lewat bot Telegram: status live, gambar dan audio, threshold, daftar yang ditelepon, mode maintenance, ringkasan harian</span></span></li><li><span class="row"><span class="t">Broadcast Detective: mencari silence dan black di rekaman lama; klik hasilnya untuk memutar momen itu</span></span></li><li><span class="row"><span class="t">Membaca apa yang sedang on air dari playout</span></span></li><li><span class="row"><span class="t">Memantau dirinya sendiri: layanan terpisah di Ubuntu saling memeriksa; jika Telegram tak terjangkau, memberi tahu lewat email dan telepon</span></span></li><li><span class="row"><span class="t">Juga memantau server restream: satu alarm yang jelas, bukan sepuluh, saat ada masalah di sana</span></span></li><li><span class="row"><span class="t">Diuji dengan log siaran nyata: 0 alarm palsu selama satu hari penuh tanpa insiden</span></span></li></ul>
+          <p class="foot">Saya juga bisa memasangnya untuk kanal Anda.</p>
+        </div>
         <div class="card">
           <h3>Server otomasyon pribadi</h3>
           <p class="what">Server yang berjalan 24/7 dan saya kelola dari luar negeri.</p>

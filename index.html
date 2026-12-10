@@ -315,19 +315,30 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
 
     <section class="block" id="sistemlerim">
       <div class="measure">
-        <h2 class="sec">Kendi kurduğum sistemler</h2>
-        <p>Her gün kullandığım iki sistem. Nasıl çalıştığımı gösteriyorlar: az bakım isteyen, kendi kendine çalışan, güvenilir araçlar.</p>
+        <h2 class="sec">Kurduğum sistemler</h2>
+        <p>Her gün çalışan dört sistem: ikisi desteklediğim bir uydu TV kanalı için, ikisi kendi işim için. Kodlarını kendim yazıyorum, yardımcım Claude.</p>
       </div>
       <div class="cards">
+        <div class="card" id="c3-webtv">
+          <h3>7/24 web TV ve restream sunucusu</h3>
+          <p class="what">Uydu TV kanalının yayınını internete taşıyan, arızada kendini toparlayan restream sunucusu.</p>
+          <ul><li><span class="row"><span class="t">Encoder'dan RTMP ile gelen tek yayını birden fazla çözünürlükte (ABR / HLS) dağıtıyor: interneti yavaş izleyici otomatik olarak düşük çözünürlüğe geçiyor</span></span></li><li><span class="row"><span class="t">Yeni bir çözünürlük eklenince ya da biri durunca master playlist 30 saniye içinde kendini güncelliyor</span></span></li><li><span class="row"><span class="t">Kanalın web sitesi için özel player: çözünürlük seçimi, bağlantı koparsa otomatik reconnect, embed sürümü</span></span></li><li><span class="row"><span class="t">5 dakikada bir health check: takılan container'ı kendisi yeniden başlatıyor, SSL sertifikasının süresi azalınca uyarıyor</span></span></li><li><span class="row"><span class="t">Dışarıya yalnız yayın açık; yönetim paneli ve istatistikler yalnız iç ağdan erişilebilir</span></span></li><li><span class="row"><span class="t">İzleyici dashboard'u: anlık ve geçmiş izleyici sayısı grafikleri</span></span></li><li><span class="row"><span class="t">Docker üzerinde çalışıyor, önünde nginx reverse proxy ve Cloudflare var</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-alarm">
+          <h3>Yayın alarm sistemi</h3>
+          <p class="what">Kanalı 7/24 izleyen ve bir sorun olunca ekibi telefonla arayan sistem. Bir gece yayın 7 dakika takıldı ve alarm çıkmadı; sistemi bu olaydan sonra baştan tasarladım.</p>
+          <ul><li><span class="row"><span class="t">NDI kaynağında freeze, black, sessizlik, takılan ses, loop ve sinyal kaybını algılıyor</span></span></li><li><span class="row"><span class="t">Telefonla (SIP) arayıp arızanın türünü sesli anons ediyor; Telegram mesajı ve arıza anının snapshot'ı ile kısa videosunu içeren e-posta gönderiyor</span></span></li><li><span class="row"><span class="t">Telegram botundan yönetiliyor: anlık durum, görüntü ve ses, threshold'lar, aranacak kişiler, bakım modu, günlük özet</span></span></li><li><span class="row"><span class="t">Yayın Dedektifi: geçmiş kayıtlarda sessizlik ve black arıyor, bulunan ana tıklayınca o anın kaydını açıyor</span></span></li><li><span class="row"><span class="t">Playout'tan o an yayında olan içeriği okuyor</span></span></li><li><span class="row"><span class="t">Kendini de izliyor: Ubuntu üzerinde birbirini denetleyen ayrı servisler; Telegram'a ulaşamazsa e-posta ve telefonla haber veriyor</span></span></li><li><span class="row"><span class="t">Restream sunucusunu da izliyor: orada bir sorun çıkarsa on alarm yerine tek ve net bir alarm veriyor</span></span></li><li><span class="row"><span class="t">Gerçek yayın loglarıyla test edildi: olaysız bir günün loglarında 0 yanlış alarm</span></span></li></ul>
+          <p class="foot">Kendi kanalınıza da kurabilirim.</p>
+        </div>
         <div class="card">
           <h3>Kişisel otomasyon sunucusu</h3>
           <p class="what">Yurt dışından yönettiğim, 7/24 çalışan bir sunucu.</p>
-          <ul><li><span class="row"><span class="t">Kendi donanımında çalışan yapay zekâ: belgeler ve veriler dışarı çıkmaz</span></span></li><li><span class="row"><span class="t">Betik, otomasyon ve dokümantasyon için Claude</span></span></li><li><span class="row"><span class="t">Telegram'dan gönderdiğim notları düzenli bir bilgi bankasına çeviren bot</span></span></li><li><span class="row"><span class="t">Zamanlanmış görevler ve 30 dakikada bir otomatik yedek</span></span></li><li><span class="row"><span class="t">Cloudflare üzerinde yalnız yetkili kişilerin açabildiği özel video arşivi</span></span></li></ul>
+          <ul><li><span class="row"><span class="t">Lokal çalışan yapay zekâ (local LLM): belgeler ve veriler dışarı çıkmaz</span></span></li><li><span class="row"><span class="t">Script, otomasyon ve dokümantasyon için Claude</span></span></li><li><span class="row"><span class="t">Telegram'dan gönderdiğim notları düzenli bir bilgi bankasına çeviren bot</span></span></li><li><span class="row"><span class="t">Zamanlanmış görevler ve 30 dakikada bir otomatik yedek</span></span></li><li><span class="row"><span class="t">Cloudflare üzerinde yalnız yetkili kişilerin açabildiği özel video arşivi</span></span></li></ul>
         </div>
         <div class="card">
           <h3>Uydu internetinden kopmayan VPN</h3>
           <p class="what">Starlink ile uzaktan çalışıyorum. Normal VPN sürekli kopuyordu, bunu çözen küçük bir kutu kurdum.</p>
-          <ul><li><span class="row"><span class="t">Şirket VPN trafiğini Cloudflare WARP üzerinden geçiren Raspberry Pi: bağlantı kopmuyor</span></span></li><li><span class="row"><span class="t">Kendi Wi-Fi ağı: bağlanan her dizüstü ve telefon şirket ağlarına ulaşıyor</span></span></li><li><span class="row"><span class="t">Her tüneli tek tıkla açıp kapatan ve izleyen Windows uygulaması</span></span></li></ul>
+          <ul><li><span class="row"><span class="t">Şirket VPN trafiğini Cloudflare WARP üzerinden geçiren Raspberry Pi: bağlantı kopmuyor</span></span></li><li><span class="row"><span class="t">Kendi Wi-Fi ağı: bağlanan her laptop ve telefon şirket ağlarına ulaşıyor</span></span></li><li><span class="row"><span class="t">Her tüneli tek tıkla açıp kapatan ve izleyen Windows uygulaması</span></span></li></ul>
           <p class="foot">Uzaktan çalışanlar, saha ekipleri ve interneti kararsız şubeler için uygun.</p>
         </div>
       </div>

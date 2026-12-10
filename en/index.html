@@ -284,10 +284,21 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
 
     <section class="block" id="systems">
       <div class="measure">
-        <h2 class="sec">Systems I built for myself</h2>
-        <p>Two systems I use every day. They show how I work: reliable tools that run on their own and need little attention.</p>
+        <h2 class="sec">Systems I built</h2>
+        <p>Four systems that run every day: two for a satellite TV channel I support and two for my own work. I write the code myself, with Claude as my assistant.</p>
       </div>
       <div class="cards">
+        <div class="card" id="c3-webtv">
+          <h3>24/7 web TV and restream server</h3>
+          <p class="what">Brings a satellite TV channel’s broadcast to the web and recovers by itself when something breaks.</p>
+          <ul><li><span class="row"><span class="t">Takes the single RTMP feed from the encoder and delivers it in multiple renditions (ABR / HLS): viewers on slow connections drop to a lower resolution automatically</span></span></li><li><span class="row"><span class="t">When a rendition is added or stops, the master playlist updates itself within 30 seconds</span></span></li><li><span class="row"><span class="t">Branded player for the channel’s website: resolution menu, auto-reconnect, embed version</span></span></li><li><span class="row"><span class="t">Health check every 5 minutes: restarts a stuck container on its own and warns before the SSL certificate expires</span></span></li><li><span class="row"><span class="t">Only the stream is public; the admin panel and stats are reachable from the internal network only</span></span></li><li><span class="row"><span class="t">Viewer dashboard: live and historical viewer count charts</span></span></li><li><span class="row"><span class="t">Runs on Docker, behind an nginx reverse proxy and Cloudflare</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-alarm">
+          <h3>On-air alarm system</h3>
+          <p class="what">Monitors the channel 24/7 and calls the team when something goes wrong. One night the stream froze for 7 minutes and no alarm went off, so I redesigned the system from scratch.</p>
+          <ul><li><span class="row"><span class="t">Detects freeze, black, silence, stuck audio, loops and signal loss on the NDI source</span></span></li><li><span class="row"><span class="t">Calls by phone (SIP) with a voice announcement of the fault type; sends a Telegram message and an email with a snapshot and a short clip of the fault</span></span></li><li><span class="row"><span class="t">Managed from a Telegram bot: live status, picture and audio, thresholds, call list, maintenance mode, daily summary</span></span></li><li><span class="row"><span class="t">Broadcast Detective: searches past recordings for silence and black; click a result to play that moment</span></span></li><li><span class="row"><span class="t">Reads what is on air right now from the playout</span></span></li><li><span class="row"><span class="t">Monitors itself too: separate services on Ubuntu check each other; if Telegram is unreachable it alerts by email and phone</span></span></li><li><span class="row"><span class="t">Also monitors the restream server: one clear alarm instead of ten when something fails there</span></span></li><li><span class="row"><span class="t">Tested against real broadcast logs: 0 false alarms over a full day without incidents</span></span></li></ul>
+          <p class="foot">I can install it for your channel too.</p>
+        </div>
         <div class="card">
           <h3>Private automation server</h3>
           <p class="what">A server that runs 24/7 and that I manage from abroad.</p>

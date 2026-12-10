@@ -283,10 +283,21 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
 
     <section class="block" id="systems">
       <div class="measure">
-        <h2 class="sec">Özüm üçün qurduğum sistemlər</h2>
-        <p>Hər gün istifadə etdiyim iki sistem. Necə işlədiyimi göstərir: özü-özünə işləyən, az qulluq tələb edən etibarlı alətlər.</p>
+        <h2 class="sec">Qurduğum sistemlər</h2>
+        <p>Hər gün işləyən dörd sistem: ikisi dəstək verdiyim bir peyk TV kanalı üçün, ikisi öz işim üçün. Kodu özüm yazıram, köməkçim Claude-dur.</p>
       </div>
       <div class="cards">
+        <div class="card" id="c3-webtv">
+          <h3>24/7 veb TV və restream serveri</h3>
+          <p class="what">Peyk TV kanalının yayımını internetə çıxaran və nasazlıqda özünü bərpa edən restream serveri.</p>
+          <ul><li><span class="row"><span class="t">Enkoderdən RTMP ilə gələn tək yayımı bir neçə rezolyusiyada (ABR / HLS) paylayır: interneti zəif olan izləyici avtomatik aşağı rezolyusiyaya keçir</span></span></li><li><span class="row"><span class="t">Yeni rezolyusiya əlavə olunanda və ya biri dayananda master playlist 30 saniyə ərzində özünü yeniləyir</span></span></li><li><span class="row"><span class="t">Kanalın saytı üçün xüsusi pleyer: rezolyusiya seçimi, avtomatik reconnect, embed versiyası</span></span></li><li><span class="row"><span class="t">Hər 5 dəqiqədən bir health check: ilişən konteyneri özü yenidən başladır, SSL sertifikatının müddəti bitməmiş xəbərdarlıq edir</span></span></li><li><span class="row"><span class="t">Xaricə yalnız yayım açıqdır; admin paneli və statistika yalnız daxili şəbəkədən əlçatandır</span></span></li><li><span class="row"><span class="t">İzləyici dashboard-u: cari və keçmiş izləyici sayı qrafikləri</span></span></li><li><span class="row"><span class="t">Docker üzərində işləyir, qarşısında nginx reverse proxy və Cloudflare var</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-alarm">
+          <h3>Efir siqnalizasiya sistemi</h3>
+          <p class="what">Kanalı 24/7 izləyən və problem olanda komandaya zəng edən sistem. Bir gecə yayım 7 dəqiqə ilişdi və siqnal çıxmadı; bundan sonra sistemi sıfırdan yenidən qurdum.</p>
+          <ul><li><span class="row"><span class="t">NDI mənbəyində freeze, black, səssizlik, ilişən səs, loop və siqnal itkisini aşkar edir</span></span></li><li><span class="row"><span class="t">Telefonla (SIP) zəng edib nasazlığın növünü səsli elan edir; Telegram mesajı və nasazlıq anının snapshot-u ilə qısa videosu olan e-poçt göndərir</span></span></li><li><span class="row"><span class="t">Telegram botundan idarə olunur: cari vəziyyət, görüntü və səs, threshold-lar, zəng ediləcək şəxslər, texniki xidmət rejimi, gündəlik xülasə</span></span></li><li><span class="row"><span class="t">Yayım Detektivi: keçmiş yazılarda səssizlik və black axtarır, tapılan ana klikləyəndə həmin anın yazısını açır</span></span></li><li><span class="row"><span class="t">Playout-dan hazırda efirdə olan məzmunu oxuyur</span></span></li><li><span class="row"><span class="t">Özünü də izləyir: Ubuntu üzərində bir-birini yoxlayan ayrı servislər; Telegram-a çata bilməsə, e-poçt və telefonla xəbər verir</span></span></li><li><span class="row"><span class="t">Restream serverini də izləyir: orada problem olanda on siqnal yerinə bir aydın siqnal verir</span></span></li><li><span class="row"><span class="t">Real yayım logları ilə test edilib: hadisəsiz bir günün loglarında 0 yalançı siqnal</span></span></li></ul>
+          <p class="foot">Sizin kanalınıza da qura bilərəm.</p>
+        </div>
         <div class="card">
           <h3>Şəxsi avtomatlaşdırma serveri</h3>
           <p class="what">Xaricdən idarə etdiyim, 24/7 işləyən server.</p>

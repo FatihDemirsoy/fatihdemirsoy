@@ -283,10 +283,21 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
 
     <section class="block" id="systems">
       <div class="measure">
-        <h2 class="sec">System jag har byggt åt mig själv</h2>
-        <p>Två system som jag använder varje dag. De visar hur jag arbetar: pålitliga verktyg som sköter sig själva och kräver lite tillsyn.</p>
+        <h2 class="sec">System jag har byggt</h2>
+        <p>Fyra system som körs varje dag: två för en satellit-TV-kanal som jag stöttar och två för mitt eget arbete. Koden skriver jag själv, med Claude som assistent.</p>
       </div>
       <div class="cards">
+        <div class="card" id="c3-webtv">
+          <h3>Webb-TV dygnet runt och restream-server</h3>
+          <p class="what">Tar en satellit-TV-kanals sändning ut på webben och återhämtar sig själv när något går fel.</p>
+          <ul><li><span class="row"><span class="t">Tar emot en enda RTMP-signal från encodern och levererar den i flera upplösningar (ABR / HLS): tittare med långsam uppkoppling går automatiskt ner i upplösning</span></span></li><li><span class="row"><span class="t">När en upplösning läggs till eller stannar uppdateras master-playlisten av sig själv inom 30 sekunder</span></span></li><li><span class="row"><span class="t">Egen player för kanalens webbplats: val av upplösning, auto-reconnect, embed-version</span></span></li><li><span class="row"><span class="t">Health check var femte minut: startar om en container som hängt sig och varnar innan SSL-certifikatet går ut</span></span></li><li><span class="row"><span class="t">Bara strömmen är öppen utåt; adminpanelen och statistiken nås bara från det interna nätet</span></span></li><li><span class="row"><span class="t">Tittar-dashboard: diagram över antal tittare live och historiskt</span></span></li><li><span class="row"><span class="t">Körs i Docker, bakom en nginx reverse proxy och Cloudflare</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-alarm">
+          <h3>Larmsystem för sändningen</h3>
+          <p class="what">Övervakar kanalen dygnet runt och ringer teamet när något går fel. En natt frös sändningen i 7 minuter utan att något larm gick, så jag byggde om systemet från grunden.</p>
+          <ul><li><span class="row"><span class="t">Upptäcker freeze, svart bild, tystnad, ljud som hakat upp sig, loopar och signalbortfall på NDI-källan</span></span></li><li><span class="row"><span class="t">Ringer upp (SIP) och läser upp vilken sorts fel det är; skickar ett Telegram-meddelande och ett mejl med en snapshot och ett kort klipp av felet</span></span></li><li><span class="row"><span class="t">Styrs från en Telegram-bot: aktuell status, bild och ljud, tröskelvärden, ringlista, underhållsläge, daglig sammanfattning</span></span></li><li><span class="row"><span class="t">Sändningsdetektiven: söker efter tystnad och svart bild i äldre inspelningar; klicka på en träff för att spela upp just det ögonblicket</span></span></li><li><span class="row"><span class="t">Läser av vad som ligger i sändning just nu från playouten</span></span></li><li><span class="row"><span class="t">Övervakar även sig själv: separata tjänster på Ubuntu kontrollerar varandra; når den inte Telegram larmar den via mejl och telefon</span></span></li><li><span class="row"><span class="t">Övervakar också restream-servern: ett tydligt larm i stället för tio när något går fel där</span></span></li><li><span class="row"><span class="t">Testat mot riktiga sändningsloggar: 0 falsklarm under ett helt dygn utan incidenter</span></span></li></ul>
+          <p class="foot">Jag kan installera det för er kanal också.</p>
+        </div>
         <div class="card">
           <h3>Egen automationsserver</h3>
           <p class="what">En server som går dygnet runt och som jag sköter från utlandet.</p>

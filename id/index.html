@@ -326,6 +326,22 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <ul><li><span class="row"><span class="t">Raspberry Pi yang mengalirkan lalu lintas VPN perusahaan lewat Cloudflare WARP, sehingga koneksi tidak putus</span></span></li><li><span class="row"><span class="t">Jaringan Wi-Fi sendiri: setiap laptop atau ponsel yang tersambung bisa menjangkau jaringan kantor</span></span></li><li><span class="row"><span class="t">Aplikasi Windows untuk menyalakan, mematikan, dan memantau setiap terowongan dengan satu klik</span></span></li></ul>
           <p class="foot">Cocok untuk pekerja jarak jauh, tim lapangan, dan kantor cabang dengan internet yang tidak stabil.</p>
         </div>
+        <div class="card wide" id="c3-video">
+          <h3>Pipeline produksi video dengan AI lokal</h3>
+          <p class="what">Pipeline video yang berjalan di komputer saya sendiri dengan satu GPU 8 GB. Tanpa layanan cloud; semua model berlisensi untuk penggunaan komersial.</p>
+          <ul><li><span class="row"><span class="t">Karakter dulu: karakter dibuat sebagai video turntable dengan latar hitam, lalu dari situ dibuat model sheet (lembar referensi)</span></span></li><li><span class="row"><span class="t">Setiap video yang dibuat dengan referensi itu menampilkan karakter yang sama (LTX-2.5 + Ingredients IC-LoRA)</span></span></li><li><span class="row"><span class="t">Pose guide untuk gerakan: skeleton OpenPose (stick figure) diambil dari video dance atau data mocap, lalu karakter mengikuti gerakan skeleton itu persis</span></span></li><li><span class="row"><span class="t">Gambar dan suara dari model yang sama; musik (ACE-Step) dan voice-over (Kokoro TTS) juga dibuat secara lokal</span></span></li><li><span class="row"><span class="t">Audio dinormalisasi ke level YouTube (-14 LUFS)</span></span></li><li><span class="row"><span class="t">Prompt, model, seed dan semua parameter tiap video dicatat, jadi hasil yang bagus bisa dibuat ulang</span></span></li><li><span class="row"><span class="t">Render panjang masuk antrean GPU; Claude menyusun rencana, antrean berjalan malam hari dan video jadi dikirim ke Telegram</span></span></li></ul>
+          <p class="foot">Pipeline serupa bisa saya bangun di hardware Anda untuk video produk, video pendek berkarakter atau konten media sosial.</p>
+        </div>
+        <div class="card" id="c3-galeri">
+          <h3>Galeri video</h3>
+          <p class="what">Web app buatan saya untuk menonton dan memilah semua video hasil pipeline. Saya juga memakainya dari ponsel.</p>
+          <ul><li><span class="row"><span class="t">Prompt, model, seed dan parameter tampil di samping tiap video; filter berdasarkan model, durasi atau rating</span></span></li><li><span class="row"><span class="t">Rating, kategori, potong dengan in/out dan catatan di detik mana pun</span></span></li><li><span class="row"><span class="t">Catatan diproses Claude: dijadikan ide video, pelajaran atau to-do</span></span></li><li><span class="row"><span class="t">Keranjang treatment: kumpulkan video referensi beserta perannya lalu kirim ke antrean produksi</span></span></li><li><span class="row"><span class="t">Akses jarak jauh hanya dari perangkat resmi (Tailscale) dan salinan privat di Cloudflare R2 + Access</span></span></li><li><span class="row"><span class="t">Antarmuka dalam bahasa Inggris, Turki dan Indonesia</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-airbox">
+          <h3>Operasi playout dari browser (sedang dikembangkan)</h3>
+          <p class="what">Yang sedang saya kerjakan: mengoperasikan playout PlayBox AirBox dari browser. Bisa dijalankan manual oleh operator, atau oleh AI bila diinginkan.</p>
+          <ul><li><span class="row"><span class="t">Protokol kontrol AirBox sudah saya pecahkan di sistem live: playlist, klip on air dan sisa waktu bisa dibaca</span></span></li><li><span class="row"><span class="t">Perintah tambah, pindah dan hapus klip di playlist sudah diuji</span></span></li><li><span class="row"><span class="t">Hitung mundur ke pergantian siaran live (STOP) cocok dengan timer AirBox sampai detik</span></span></li><li><span class="row"><span class="t">Target: rundown, peringatan file hilang dan sistem alarm dalam satu panel</span></span></li></ul>
+        </div>
       </div>
       <p class="sys-end">Saya juga bisa membuat sistem serupa untuk bisnis Anda. <a href="#contact">Ceritakan kebutuhan Anda →</a></p>
     </section>

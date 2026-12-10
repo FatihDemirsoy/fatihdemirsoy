@@ -326,6 +326,22 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <ul><li><span class="row"><span class="t">En Raspberry Pi som skickar företagets VPN-trafik via Cloudflare WARP, så att anslutningen håller</span></span></li><li><span class="row"><span class="t">Ett eget Wi-Fi-nät: varje dator eller telefon som ansluter når kontorets nätverk</span></span></li><li><span class="row"><span class="t">En Windows-app som startar, stoppar och övervakar varje tunnel med ett klick</span></span></li></ul>
           <p class="foot">Passar distansarbetare, fältpersonal och filialkontor med instabilt internet.</p>
         </div>
+        <div class="card wide" id="c3-video">
+          <h3>Lokal AI-pipeline för videoproduktion</h3>
+          <p class="what">En videopipeline som körs på min egen dator med ett enda grafikkort på 8 GB. Inga molntjänster; alla modeller är licensierade för kommersiellt bruk.</p>
+          <ul><li><span class="row"><span class="t">Karaktären först: den genereras som en turntable-video mot svart bakgrund, och ur den tas ett model sheet (referensark) fram</span></span></li><li><span class="row"><span class="t">Varje video som görs med den referensen behåller samma karaktär (LTX-2.5 + Ingredients IC-LoRA)</span></span></li><li><span class="row"><span class="t">Pose guide för rörelser: ett OpenPose-skelett (streckgubbe) tas fram ur en dansvideo eller mocap-data, och karaktären följer skelettets rörelser exakt</span></span></li><li><span class="row"><span class="t">Bild och ljud kommer från samma modell; musik (ACE-Step) och speakerröst (Kokoro TTS) genereras också lokalt</span></span></li><li><span class="row"><span class="t">Ljudet normaliseras till YouTube-nivå (-14 LUFS)</span></span></li><li><span class="row"><span class="t">Prompt, modell, seed och alla parametrar för varje video loggas, så att ett bra resultat kan återskapas</span></span></li><li><span class="row"><span class="t">Långa renderingar ställs i en GPU-kö; Claude skriver planen, kön körs på natten och färdiga videor kommer till Telegram</span></span></li></ul>
+          <p class="foot">Jag kan bygga en liknande pipeline på er hårdvara för produktvideor, korta videor med karaktärer eller innehåll för sociala medier.</p>
+        </div>
+        <div class="card" id="c3-galeri">
+          <h3>Videogalleri</h3>
+          <p class="what">En webbapp jag har skrivit för att titta på och sortera alla videor som pipelinen gör. Jag använder den från mobilen också.</p>
+          <ul><li><span class="row"><span class="t">Prompt, modell, seed och parametrar visas bredvid varje video; filtrera på modell, längd eller betyg</span></span></li><li><span class="row"><span class="t">Betyg, kategorier, klippning med in/out-punkter och anteckningar på valfri sekund</span></span></li><li><span class="row"><span class="t">Claude bearbetar anteckningarna: gör om dem till videoidéer, lärdomar eller att göra-punkter</span></span></li><li><span class="row"><span class="t">Treatment-korg: samla referensvideor med sina roller och skicka dem till produktionskön</span></span></li><li><span class="row"><span class="t">Fjärråtkomst bara från behöriga enheter (Tailscale) och från en privat kopia på Cloudflare R2 + Access</span></span></li><li><span class="row"><span class="t">Gränssnitt på engelska, turkiska och indonesiska</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-airbox">
+          <h3>Playout-drift från webbläsaren (under utveckling)</h3>
+          <p class="what">Det jag jobbar med just nu: att köra en PlayBox AirBox-playout från webbläsaren. En operatör kan sköta den för hand, eller AI om man vill.</p>
+          <ul><li><span class="row"><span class="t">Jag har listat ut AirBox styrprotokoll i det skarpa systemet: playlist, klippet i sändning och återstående tid kan läsas</span></span></li><li><span class="row"><span class="t">Kommandon för att lägga till, flytta och ta bort klipp i playlisten är testade</span></span></li><li><span class="row"><span class="t">Nedräkningen till nästa liveövergång (STOP) stämmer med AirBox egen timer på sekunden</span></span></li><li><span class="row"><span class="t">Mål: körschema, varning för saknade filer och larmsystemet i en och samma panel</span></span></li></ul>
+        </div>
       </div>
       <p class="sys-end">Jag kan bygga något liknande för ert företag. <a href="#contact">Berätta vad ni behöver →</a></p>
     </section>

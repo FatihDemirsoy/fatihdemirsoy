@@ -358,6 +358,22 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <ul><li><span class="row"><span class="t">Şirket VPN trafiğini Cloudflare WARP üzerinden geçiren Raspberry Pi: bağlantı kopmuyor</span></span></li><li><span class="row"><span class="t">Kendi Wi-Fi ağı: bağlanan her laptop ve telefon şirket ağlarına ulaşıyor</span></span></li><li><span class="row"><span class="t">Her tüneli tek tıkla açıp kapatan ve izleyen Windows uygulaması</span></span></li></ul>
           <p class="foot">Uzaktan çalışanlar, saha ekipleri ve interneti kararsız şubeler için uygun.</p>
         </div>
+        <div class="card wide" id="c3-video">
+          <h3>Yerel yapay zekâ ile video üretim hattı</h3>
+          <p class="what">Kendi bilgisayarımda, tek bir 8 GB ekran kartıyla çalışan video üretim hattı. Bulut servisi yok; modeller ticari kullanıma açık lisanslı.</p>
+          <ul><li><span class="row"><span class="t">Önce karakter modeli: karakter siyah fonda dönen bir turntable videosu olarak üretiliyor, ondan karakterin model sheet'i (referans sayfası) çıkıyor</span></span></li><li><span class="row"><span class="t">Bu referansla üretilen her videoda karakter aynı kalıyor (LTX-2.5 + Ingredients IC-LoRA)</span></span></li><li><span class="row"><span class="t">Hareket için poz kılavuzu: bir dans videosundan ya da mocap kaydından OpenPose iskeleti (çöp adam) çıkarılıyor, karakter bu iskeletin hareketini birebir yapıyor</span></span></li><li><span class="row"><span class="t">Görüntü ve ses aynı modelden; müzik (ACE-Step) ve seslendirme (Kokoro TTS) de lokalde üretiliyor</span></span></li><li><span class="row"><span class="t">Ses YouTube seviyesine (-14 LUFS) normalize ediliyor</span></span></li><li><span class="row"><span class="t">Her videonun istemi, modeli, seed'i ve bütün parametreleri kaydediliyor: beğenilen sonuç tekrar üretilebiliyor</span></span></li><li><span class="row"><span class="t">Uzun üretimler GPU sırasına giriyor; plan Claude'dan, kuyruk gece çalışıyor, biten video Telegram'a geliyor</span></span></li></ul>
+          <p class="foot">Ürün tanıtımı, karakterli kısa video ya da sosyal medya içeriği için benzer bir hattı sizin donanımınıza da kurabilirim.</p>
+        </div>
+        <div class="card" id="c3-galeri">
+          <h3>Video galerisi</h3>
+          <p class="what">Üretilen bütün videoları izleyip ayıkladığım, kendi yazdığım web uygulaması. Telefondan da kullanıyorum.</p>
+          <ul><li><span class="row"><span class="t">Her videonun istemi, modeli, seed'i ve parametreleri yanında; modele, süreye, puana göre filtreleme</span></span></li><li><span class="row"><span class="t">Puan, kategori, in/out ile kesme ve videonun istenen saniyesine not</span></span></li><li><span class="row"><span class="t">Notları Claude işliyor: video fikrine, ders notuna ya da yapılacak işe dönüştürüyor</span></span></li><li><span class="row"><span class="t">Senaryo sepeti (treatment): referans videoları rolleriyle toplayıp üretim listesine gönderme</span></span></li><li><span class="row"><span class="t">Uzaktan izleme yalnız yetkili cihazlardan (Tailscale) ve Cloudflare R2 + Access üzerindeki özel kopyadan</span></span></li><li><span class="row"><span class="t">Arayüz İngilizce, Türkçe ve Endonezce</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-airbox">
+          <h3>Tarayıcıdan playout operatörlüğü (geliştiriliyor)</h3>
+          <p class="what">Şu an üzerinde çalıştığım iş: PlayBox AirBox playout'unu tarayıcıdan yönetmek. Operatörlüğü bir insan elle yapabilecek, istenirse yapay zekâ yürütecek.</p>
+          <ul><li><span class="row"><span class="t">AirBox'ın kontrol protokolünü canlı sistemde çözdüm: playlist, yayındaki klip ve kalan süre okunuyor</span></span></li><li><span class="row"><span class="t">Playlist'e klip ekleme, taşıma ve silme komutları test edildi</span></span></li><li><span class="row"><span class="t">Canlı yayın devrine (STOP) geri sayım, AirBox'ın kendi sayacıyla dakika:saniye tutuyor</span></span></li><li><span class="row"><span class="t">Hedef: yayın akışı, eksik dosya uyarısı ve alarm sistemi tek panelde</span></span></li></ul>
+        </div>
       </div>
       <p class="sys-end">Benzerini işiniz için de kurabilirim. <a href="#iletisim">Ne istediğinizi yazın →</a></p>
     </section>

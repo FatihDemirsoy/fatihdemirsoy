@@ -327,6 +327,22 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <ul><li><span class="row"><span class="t">A Raspberry Pi that sends company VPN traffic through Cloudflare WARP, so the connection stays up</span></span></li><li><span class="row"><span class="t">Its own Wi-Fi network: any laptop or phone that joins it reaches the office networks</span></span></li><li><span class="row"><span class="t">A Windows app that starts, stops and monitors each tunnel with one click</span></span></li></ul>
           <p class="foot">Useful for remote workers, field teams and branch offices with unstable internet.</p>
         </div>
+        <div class="card wide" id="c3-video">
+          <h3>Local AI video production pipeline</h3>
+          <p class="what">A video pipeline that runs on my own computer with a single 8 GB GPU. No cloud services; all models are licensed for commercial use.</p>
+          <ul><li><span class="row"><span class="t">Character first: the character is generated as a turntable video on a black background, and a model sheet (reference sheet) is made from it</span></span></li><li><span class="row"><span class="t">Every video made with that reference keeps the same character (LTX-2.5 + Ingredients IC-LoRA)</span></span></li><li><span class="row"><span class="t">Pose guide for motion: an OpenPose skeleton (stick figure) is extracted from a dance video or mocap data, and the character follows that skeleton move for move</span></span></li><li><span class="row"><span class="t">Picture and sound come from the same model; music (ACE-Step) and voice-over (Kokoro TTS) are generated locally too</span></span></li><li><span class="row"><span class="t">Audio is normalized to YouTube level (-14 LUFS)</span></span></li><li><span class="row"><span class="t">The prompt, model, seed and every parameter of each video are logged, so a good result can be reproduced</span></span></li><li><span class="row"><span class="t">Long renders join a GPU queue; Claude writes the plan, the queue runs overnight and finished videos arrive on Telegram</span></span></li></ul>
+          <p class="foot">I can build a similar pipeline on your hardware for product videos, character shorts or social media content.</p>
+        </div>
+        <div class="card" id="c3-galeri">
+          <h3>Video gallery</h3>
+          <p class="what">A web app I wrote to watch and sort every video the pipeline produces. I use it from my phone too.</p>
+          <ul><li><span class="row"><span class="t">Prompt, model, seed and parameters shown next to each video; filter by model, length or rating</span></span></li><li><span class="row"><span class="t">Ratings, categories, cutting with in/out points and notes pinned to any second of a video</span></span></li><li><span class="row"><span class="t">Claude processes the notes: turns them into video ideas, lessons learned or to-dos</span></span></li><li><span class="row"><span class="t">Treatment basket: collect reference videos with their roles and send them to the production queue</span></span></li><li><span class="row"><span class="t">Remote viewing only from authorized devices (Tailscale) and from a private copy on Cloudflare R2 + Access</span></span></li><li><span class="row"><span class="t">Interface in English, Turkish and Indonesian</span></span></li></ul>
+        </div>
+        <div class="card" id="c3-airbox">
+          <h3>Playout operation from the browser (in progress)</h3>
+          <p class="what">What I’m working on now: running a PlayBox AirBox playout from the browser. A person can operate it by hand, or AI can run it if wanted.</p>
+          <ul><li><span class="row"><span class="t">I worked out AirBox’s control protocol on the live system: playlist, on-air clip and remaining time can be read</span></span></li><li><span class="row"><span class="t">Commands to add, move and delete clips in the playlist are tested</span></span></li><li><span class="row"><span class="t">The countdown to the next live handover (STOP) matches AirBox’s own timer to the second</span></span></li><li><span class="row"><span class="t">Goal: rundown, missing-file warnings and the alarm system in one panel</span></span></li></ul>
+        </div>
       </div>
       <p class="sys-end">I can build something similar for your business. <a href="#contact">Tell me what you need →</a></p>
     </section>

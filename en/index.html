@@ -285,7 +285,7 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
     <section class="block" id="systems">
       <div class="measure">
         <h2 class="sec">Systems I built</h2>
-        <p>Four systems that run every day: two for a satellite TV channel I support and two for my own work. I write the code myself, with Claude as my assistant.</p>
+        <p>Systems I built for a satellite TV channel I support and for my own work. I write the code myself, with Claude as my assistant.</p>
       </div>
       <div class="cards">
         <div class="card" id="c3-webtv">
@@ -298,6 +298,12 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <p class="what">Monitors the channel 24/7 and calls the team when something goes wrong. One night the stream froze for 7 minutes and no alarm went off, so I redesigned the system from scratch.</p>
           <ul><li><span class="row"><span class="t">Detects freeze, black, silence, stuck audio, loops and signal loss on the NDI source</span></span></li><li><span class="row"><span class="t">Calls by phone (SIP) with a voice announcement of the fault type; sends a Telegram message and an email with a snapshot and a short clip of the fault</span></span></li><li><span class="row"><span class="t">Managed from a Telegram bot: live status, picture and audio, thresholds, call list, maintenance mode, daily summary</span></span></li><li><span class="row"><span class="t">Broadcast Detective: searches past recordings for silence and black; click a result to play that moment</span></span></li><li><span class="row"><span class="t">Reads what is on air right now from the playout</span></span></li><li><span class="row"><span class="t">Monitors itself too: separate services on Ubuntu check each other; if Telegram is unreachable it alerts by email and phone</span></span></li><li><span class="row"><span class="t">Also monitors the restream server: one clear alarm instead of ten when something fails there</span></span></li><li><span class="row"><span class="t">Tested against real broadcast logs: 0 false alarms over a full day without incidents</span></span></li></ul>
           <p class="foot">I can install it for your channel too.</p>
+        </div>
+        <div class="card wide" id="c3-yarisma">
+          <h3>TV game show run from a single vMix</h3>
+          <p class="what">“10 Ton Yem Bulmaca”, a studio quiz show on AGRO TV (2021–2022). I built the whole technical flow of the show on one vMix computer, run by a single operator. <a href="https://www.youtube.com/watch?v=RpsZGS9IHsM" target="_blank" rel="noopener">Watch the first episode on YouTube →</a></p>
+          <ul><li><span class="row"><span class="t">vMix as the CG: question, box and score graphics are vMix titles</span></span></li><li><span class="row"><span class="t">I had the graphics designed to use as few computer resources as possible, so CG, audio, SRT and the video call ran together on one machine</span></span></li><li><span class="row"><span class="t">Questions are pulled from Excel through a Data Source</span></span></li><li><span class="row"><span class="t">The points behind the boxes also come from Excel and can be changed during the show: no fixed-value boxes</span></span></li><li><span class="row"><span class="t">Video feeds to the contestant’s and host’s tablets go out over SRT</span></span></li><li><span class="row"><span class="t">Show stings and sound effects play from vMix too</span></span></li><li><span class="row"><span class="t">When a contestant phones a friend, the video call is connected from the same vMix computer and shown on the video wall</span></span></li><li><span class="row"><span class="t">For both recorded and live shows, a single vision mixer director was enough</span></span></li></ul>
+          <p class="foot">I can build your quiz show, entertainment program or event graphics on a single vMix too.</p>
         </div>
         <div class="card">
           <h3>Private automation server</h3>

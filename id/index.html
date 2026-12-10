@@ -284,7 +284,7 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
     <section class="block" id="systems">
       <div class="measure">
         <h2 class="sec">Sistem yang saya bangun</h2>
-        <p>Empat sistem yang berjalan setiap hari: dua untuk stasiun TV satelit yang saya tangani dan dua untuk pekerjaan saya sendiri. Kodenya saya tulis sendiri, dibantu Claude.</p>
+        <p>Sistem yang saya bangun untuk stasiun TV satelit yang saya tangani dan untuk pekerjaan saya sendiri. Kodenya saya tulis sendiri, dibantu Claude.</p>
       </div>
       <div class="cards">
         <div class="card" id="c3-webtv">
@@ -297,6 +297,12 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <p class="what">Memantau kanal 24/7 dan menelepon tim saat terjadi masalah. Suatu malam siaran freeze 7 menit tanpa alarm, jadi saya merancang ulang sistemnya dari awal.</p>
           <ul><li><span class="row"><span class="t">Mendeteksi freeze, black, silence, audio macet, loop, dan hilangnya sinyal pada sumber NDI</span></span></li><li><span class="row"><span class="t">Menelepon (SIP) dengan pengumuman suara jenis gangguannya; mengirim pesan Telegram dan email berisi snapshot serta klip pendek gangguan</span></span></li><li><span class="row"><span class="t">Dikelola lewat bot Telegram: status live, gambar dan audio, threshold, daftar yang ditelepon, mode maintenance, ringkasan harian</span></span></li><li><span class="row"><span class="t">Broadcast Detective: mencari silence dan black di rekaman lama; klik hasilnya untuk memutar momen itu</span></span></li><li><span class="row"><span class="t">Membaca apa yang sedang on air dari playout</span></span></li><li><span class="row"><span class="t">Memantau dirinya sendiri: layanan terpisah di Ubuntu saling memeriksa; jika Telegram tak terjangkau, memberi tahu lewat email dan telepon</span></span></li><li><span class="row"><span class="t">Juga memantau server restream: satu alarm yang jelas, bukan sepuluh, saat ada masalah di sana</span></span></li><li><span class="row"><span class="t">Diuji dengan log siaran nyata: 0 alarm palsu selama satu hari penuh tanpa insiden</span></span></li></ul>
           <p class="foot">Saya juga bisa memasangnya untuk kanal Anda.</p>
+        </div>
+        <div class="card wide" id="c3-yarisma">
+          <h3>Kuis TV yang dijalankan dari satu vMix</h3>
+          <p class="what">“10 Ton Yem Bulmaca”, program kuis studio di AGRO TV (2021–2022). Seluruh alur teknis kuis saya bangun di satu komputer vMix, dijalankan oleh satu operator. <a href="https://www.youtube.com/watch?v=RpsZGS9IHsM" target="_blank" rel="noopener">Tonton episode pertama di YouTube →</a></p>
+          <ul><li><span class="row"><span class="t">vMix sebagai CG: grafik soal, kotak dan skor dibuat dengan title vMix</span></span></li><li><span class="row"><span class="t">Desain grafis saya minta dibuat seringan mungkin bagi sumber daya komputer: CG, audio, SRT dan video call berjalan bersama di satu mesin</span></span></li><li><span class="row"><span class="t">Soal diambil dari Excel lewat Data Source</span></span></li><li><span class="row"><span class="t">Poin di balik kotak juga dari Excel dan bisa diubah saat acara berlangsung: tidak ada kotak dengan nilai tetap</span></span></li><li><span class="row"><span class="t">Video ke tablet di depan peserta dan pembawa acara dikirim lewat SRT</span></span></li><li><span class="row"><span class="t">Efek dan suara kuis juga diputar dari vMix</span></span></li><li><span class="row"><span class="t">Saat peserta ingin bertanya ke kenalannya, video call disambungkan dari komputer vMix yang sama dan tampil di video wall</span></span></li><li><span class="row"><span class="t">Untuk rekaman maupun siaran live, cukup satu sutradara di vision mixer</span></span></li></ul>
+          <p class="foot">Kuis, program hiburan atau grafis acara Anda juga bisa saya bangun di satu vMix.</p>
         </div>
         <div class="card">
           <h3>Server otomasyon pribadi</h3>

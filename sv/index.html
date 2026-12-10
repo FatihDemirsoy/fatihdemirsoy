@@ -284,7 +284,7 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
     <section class="block" id="systems">
       <div class="measure">
         <h2 class="sec">System jag har byggt</h2>
-        <p>Fyra system som körs varje dag: två för en satellit-TV-kanal som jag stöttar och två för mitt eget arbete. Koden skriver jag själv, med Claude som assistent.</p>
+        <p>System jag har byggt för en satellit-TV-kanal som jag stöttar och för mitt eget arbete. Koden skriver jag själv, med Claude som assistent.</p>
       </div>
       <div class="cards">
         <div class="card" id="c3-webtv">
@@ -297,6 +297,12 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <p class="what">Övervakar kanalen dygnet runt och ringer teamet när något går fel. En natt frös sändningen i 7 minuter utan att något larm gick, så jag byggde om systemet från grunden.</p>
           <ul><li><span class="row"><span class="t">Upptäcker freeze, svart bild, tystnad, ljud som hakat upp sig, loopar och signalbortfall på NDI-källan</span></span></li><li><span class="row"><span class="t">Ringer upp (SIP) och läser upp vilken sorts fel det är; skickar ett Telegram-meddelande och ett mejl med en snapshot och ett kort klipp av felet</span></span></li><li><span class="row"><span class="t">Styrs från en Telegram-bot: aktuell status, bild och ljud, tröskelvärden, ringlista, underhållsläge, daglig sammanfattning</span></span></li><li><span class="row"><span class="t">Sändningsdetektiven: söker efter tystnad och svart bild i äldre inspelningar; klicka på en träff för att spela upp just det ögonblicket</span></span></li><li><span class="row"><span class="t">Läser av vad som ligger i sändning just nu från playouten</span></span></li><li><span class="row"><span class="t">Övervakar även sig själv: separata tjänster på Ubuntu kontrollerar varandra; når den inte Telegram larmar den via mejl och telefon</span></span></li><li><span class="row"><span class="t">Övervakar också restream-servern: ett tydligt larm i stället för tio när något går fel där</span></span></li><li><span class="row"><span class="t">Testat mot riktiga sändningsloggar: 0 falsklarm under ett helt dygn utan incidenter</span></span></li></ul>
           <p class="foot">Jag kan installera det för er kanal också.</p>
+        </div>
+        <div class="card wide" id="c3-yarisma">
+          <h3>TV-frågesport som körs från en enda vMix</h3>
+          <p class="what">”10 Ton Yem Bulmaca”, ett frågesportprogram i studio på AGRO TV (2021–2022). Jag byggde hela det tekniska flödet på en enda vMix-dator, som sköttes av en operatör. <a href="https://www.youtube.com/watch?v=RpsZGS9IHsM" target="_blank" rel="noopener">Se första avsnittet på YouTube →</a></p>
+          <ul><li><span class="row"><span class="t">vMix som CG: grafik för frågor, lådor och poäng är vMix-titlar</span></span></li><li><span class="row"><span class="t">Grafiken togs fram för att belasta datorn så lite som möjligt: CG, ljud, SRT och videosamtal gick tillsammans på en maskin</span></span></li><li><span class="row"><span class="t">Frågorna hämtas från Excel via en Data Source</span></span></li><li><span class="row"><span class="t">Poängen bakom lådorna kommer också från Excel och kan ändras under programmet: inga lådor med fast värde</span></span></li><li><span class="row"><span class="t">Bild till tävlandes och programledarens surfplattor skickas via SRT</span></span></li><li><span class="row"><span class="t">Jinglar och ljudeffekter spelas också från vMix</span></span></li><li><span class="row"><span class="t">När en tävlande vill fråga en vän kopplas videosamtalet upp från samma vMix-dator och visas på videoväggen</span></span></li><li><span class="row"><span class="t">Både vid inspelning och live räckte det med en enda bildproducent vid bildmixern</span></span></li></ul>
+          <p class="foot">Jag kan bygga er frågesport, ert underhållningsprogram eller er eventgrafik på en enda vMix också.</p>
         </div>
         <div class="card">
           <h3>Egen automationsserver</h3>

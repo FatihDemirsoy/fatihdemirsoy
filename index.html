@@ -316,7 +316,7 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
     <section class="block" id="sistemlerim">
       <div class="measure">
         <h2 class="sec">Kurduğum sistemler</h2>
-        <p>Her gün çalışan dört sistem: ikisi desteklediğim bir uydu TV kanalı için, ikisi kendi işim için. Kodlarını kendim yazıyorum, yardımcım Claude.</p>
+        <p>Desteklediğim bir uydu TV kanalı ve kendi işim için kurduğum sistemler. Kodlarını kendim yazıyorum, yardımcım Claude.</p>
       </div>
       <div class="cards">
         <div class="card" id="c3-webtv">
@@ -329,6 +329,12 @@ footer{font-size:.9rem;color:var(--muted);padding:1.5rem 0 2.5rem;border-top:1px
           <p class="what">Kanalı 7/24 izleyen ve bir sorun olunca ekibi telefonla arayan sistem. Bir gece yayın 7 dakika takıldı ve alarm çıkmadı; sistemi bu olaydan sonra baştan tasarladım.</p>
           <ul><li><span class="row"><span class="t">NDI kaynağında freeze, black, sessizlik, takılan ses, loop ve sinyal kaybını algılıyor</span></span></li><li><span class="row"><span class="t">Telefonla (SIP) arayıp arızanın türünü sesli anons ediyor; Telegram mesajı ve arıza anının snapshot'ı ile kısa videosunu içeren e-posta gönderiyor</span></span></li><li><span class="row"><span class="t">Telegram botundan yönetiliyor: anlık durum, görüntü ve ses, threshold'lar, aranacak kişiler, bakım modu, günlük özet</span></span></li><li><span class="row"><span class="t">Yayın Dedektifi: geçmiş kayıtlarda sessizlik ve black arıyor, bulunan ana tıklayınca o anın kaydını açıyor</span></span></li><li><span class="row"><span class="t">Playout'tan o an yayında olan içeriği okuyor</span></span></li><li><span class="row"><span class="t">Kendini de izliyor: Ubuntu üzerinde birbirini denetleyen ayrı servisler; Telegram'a ulaşamazsa e-posta ve telefonla haber veriyor</span></span></li><li><span class="row"><span class="t">Restream sunucusunu da izliyor: orada bir sorun çıkarsa on alarm yerine tek ve net bir alarm veriyor</span></span></li><li><span class="row"><span class="t">Gerçek yayın loglarıyla test edildi: olaysız bir günün loglarında 0 yanlış alarm</span></span></li></ul>
           <p class="foot">Kendi kanalınıza da kurabilirim.</p>
+        </div>
+        <div class="card wide" id="c3-yarisma">
+          <h3>Tek vMix ile yönetilen TV bilgi yarışması</h3>
+          <p class="what">AGRO TV'nin stüdyo yarışma programı “10 Ton Yem Bulmaca” (2021–2022). Yarışmanın bütün teknik akışını tek bir vMix bilgisayarına kurdum; sistemi tek operatör yönetti. <a href="https://www.youtube.com/watch?v=RpsZGS9IHsM" target="_blank" rel="noopener">İlk bölümü YouTube'da izleyin →</a></p>
+          <ul><li><span class="row"><span class="t">vMix'i KJ (karakter jeneratörü) olarak kullandım: soru, kutu ve puan grafikleri vMix title'larıyla</span></span></li><li><span class="row"><span class="t">Grafik tasarımlarını bilgisayar kaynaklarını en az tüketecek şekilde yaptırdım: tek makinede KJ, ses, SRT ve görüntülü görüşme birlikte çalıştı</span></span></li><li><span class="row"><span class="t">Sorular Excel'den Data Source ile çekiliyor</span></span></li><li><span class="row"><span class="t">Kutuların arkasındaki puanlar da Excel'den geliyor ve yayın sırasında değiştirilebiliyor: sabit puanlı kutu tasarımı yok</span></span></li><li><span class="row"><span class="t">Yarışmacının ve sunucunun önündeki tabletlere görüntü SRT ile gidiyor</span></span></li><li><span class="row"><span class="t">Yarışma efektleri ve sesleri de vMix'ten çalınıyor</span></span></li><li><span class="row"><span class="t">Yarışmacı soruyu bir tanıdığına sormak isteyince görüntülü görüşme aynı vMix bilgisayarından bağlanıyor ve videowall'da görünüyor</span></span></li><li><span class="row"><span class="t">Reji kaydında da canlı yayında da yalnız bir resim seçici yönetmen yeterli oldu</span></span></li></ul>
+          <p class="foot">Yarışma, eğlence programı ya da etkinlik grafiklerinizi de tek vMix ile kurabilirim.</p>
         </div>
         <div class="card">
           <h3>Kişisel otomasyon sunucusu</h3>
